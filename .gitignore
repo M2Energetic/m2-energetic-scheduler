@@ -1,0 +1,10 @@
+.clinerules
+.codex
+/build/
+/.cache/
+/.pre-commit-config.yaml
+*.so
+*.o
+__pycache__/
+*.py[cod]
+*.swp
